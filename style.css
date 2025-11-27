@@ -1,0 +1,854 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+    box-shadow: 0px 5px 5px -2px rgba(68, 66, 66, 0.4);
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    top: 0;
+    z-index: 1000;
+
+
+}
+
+.logo {
+    margin-left: 110px;
+}
+
+.logo img {
+    width: 100px;
+}
+
+.logo p {
+
+    display: inline-block;
+    color: #fa804c;
+    font-weight: 900;
+    font-size: 24px;
+
+}
+
+
+
+.logo span {
+    color: black;
+    font-size: 24px;
+}
+
+.nav {
+    margin-right: 110px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 576px) {
+    .header {
+        display: flex;
+        position: relative;
+
+    }
+
+    .nav ul {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        margin-right: 20px;
+        position: absolute;
+        right: 0;
+
+
+    }
+
+    .logo img {
+        width: 55px;
+        position: absolute;
+        left: 50px;
+        top: 15px;
+    }
+
+
+    .nav {
+        margin-right: 20px;
+    }
+
+}
+
+@media (min-width: 576px) and (max-width: 768px) {
+
+    .nav ul li {
+        display: none;
+        /* menu hide */
+    }
+
+    .hamburger {
+        display: block;
+        /* hamburger show */
+        position: absolute;
+        right: 20px;
+        cursor: pointer;
+    }
+
+    .logo img {
+        width: 60px;
+        /* logo size adjust */
+    }
+
+    .header {
+        display: flex;
+        position: relative;
+
+    }
+
+
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+    .nav ul li {
+        display: none;
+        /* menu hide */
+    }
+
+    .hamburger {
+        display: block;
+        /* hamburger show */
+        position: absolute;
+        right: 40px;
+        cursor: pointer;
+    }
+
+    .logo img {
+        width: 70px;
+        /* logo size adjust */
+    }
+
+    .header {
+        display: flex;
+        position: relative;
+
+    }
+}
+
+
+@media (min-width: 992px) {
+
+    .nav ul {
+        display: flex;
+        /* menu wapis show */
+    }
+
+    .hamburger {
+        display: none;
+        /* hamburger hide */
+    }
+
+    .logo img {
+        width: 90px;
+        /* desktop size */
+    }
+}
+
+
+/* Heeeeeerrrrrrrroooooooooooooooooo */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 70px;
+}
+
+.hero1 img {
+    width: 500px;
+}
+
+.hero1 {
+    padding: 20px 100px;
+
+}
+
+.hero2 {
+    padding: 0px 100px;
+}
+
+.nike {
+    font-size: 48px;
+    font-weight: 900;
+    color: #fa804c;
+    margin-bottom: -10px;
+}
+
+.nik {
+    color: #363958;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero2 p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #555555;
+}
+
+.hero2 button {
+    background-color: #4267cc;
+    color: white;
+    border: none;
+    padding: 10px 10px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+@media (max-width: 576px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: left;
+        padding: 0;
+        align-items: center;
+        justify-content: center;
+        /* Sab center align ho jaye horizontally */
+
+        overflow-x: hidden;
+        /* safe guard */
+    }
+
+    .hero1 img {
+        width: 100%;
+        /* Image full responsive */
+        max-width: 400px;
+        /* Limit size */
+    }
+
+    .hero1 {
+        padding: 0;
+        /* extra space remove */
+    }
+
+    .hero2 {
+        padding: 80px;
+        /* 50px bohot zyada tha */
+        width: 100%;
+        /* overflow block */
+        box-sizing: border-box;
+
+        margin-top: 50px;
+
+
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: left;
+        padding: 0;
+        align-items: center;
+        /* Sab center align ho jaye horizontally */
+
+        overflow-x: hidden;
+        /* safe guard */
+    }
+
+    .hero1 img {
+        width: 100%;
+        /* Image full responsive */
+        max-width: 450px;
+        /* Limit size */
+    }
+
+    .hero1 {
+        padding: 0;
+        /* extra space remove */
+    }
+
+    .hero2 {
+
+        margin: 0 auto;
+        padding: 150px;
+        /* 50px bohot zyada tha */
+        width: 100%;
+        /* overflow block */
+        box-sizing: border-box;
+
+    }
+}
+
+/* Medium devices: 768px to 992px */
+@media (min-width: 769px) and (max-width: 992px) {
+    .hero {
+        display: flex;
+        width: 100%;
+    }
+
+    .hero1 {
+        width: 40%;
+    }
+
+    .hero1 img {
+
+        width: 300px;
+        /* Image 70% width */
+
+    }
+
+    .hero2 {
+        text-align: left;
+        margin-top: 30px;
+        width: 60%;
+
+    }
+
+    .hero2 button {
+        margin-top: 20px;
+    }
+}
+
+/* Large devices: 993px to 1199px */
+@media (min-width: 993px) and (max-width: 1199px) {
+    .hero {
+
+        overflow-x: hidden;
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .hero1 {
+        width: 40%;
+        padding: 20px 70px;
+    }
+
+    .hero1 img {
+        width: 400px;
+        height: auto;
+    }
+
+    .hero2 {
+        width: 60%;
+        text-align: left;
+    }
+}
+
+
+/* cardddddddddddddddddddddddddddddddddddddddddddddddddddddddddd */
+
+.card {
+    background-color: aliceblue;
+}
+
+.causual {
+    text-align: left;
+    padding: 40px 80px 20px 100px;
+    font-size: 50px;
+    font-weight: 900;
+}
+
+.cds {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+}
+
+.card1 {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 27%;
+
+    height: auto;
+    /* keep card same */
+    display: flex;
+    flex-direction: column;
+}
+
+
+.card1 img {
+    width: 100%;
+    height: 250px;
+    /* fix height */
+    object-fit: contain;
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+
+
+
+.card1 h3 {
+    font-size: 25px;
+    text-align: left;
+    color: #363958;
+    padding: 10px 3px;
+}
+
+.card1 p {
+    font-size: 16px;
+    color: #555555;
+    text-align: left;
+    padding: 5px 3px;
+}
+
+.dollar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5px;
+}
+
+.dollar span {
+    font-size: 25px;
+    font-weight: 700;
+    color: #fa804c;
+}
+
+.dollar button {
+    background-color: #4267cc;
+    color: white;
+    border: none;
+    padding: 10px 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+
+@media (max-width: 576px) {
+    .cds {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .card1 {
+        width: 100%;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .cds {
+        flex-direction: column;
+        padding: 0 60px;
+    }
+
+    .card1 {
+        width: 100%;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .cds {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .card1 {
+        width: 45%;
+    }
+}
+
+@media (min-width: 993px) and (max-width: 1199px) {
+    .cds {
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .card1 {
+        width: 30%;
+    }
+}
+
+.iconic {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 0;
+}
+
+.structure {
+    /* display: flex; */
+}
+
+.first {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* image aur text ke beech gap */
+
+    margin: 30px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.first img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.first .text {
+    display: flex;
+    flex-direction: column;
+    /* h3 upar, p neeche */
+}
+
+.first h3 {
+    margin: 0;
+    /* extra space hatao */
+    font-size: 20px;
+    font-weight: 700;
+    color: #363958;
+
+}
+
+.first p {
+    margin: 5px 0 0 0;
+    /* h3 ke neeche thoda gap */
+    font-size: 14px;
+    line-height: 1.4;
+    color: rgb(54, 52, 52);
+}
+
+.imagess img {
+    width: 500px;
+
+    margin-top: 150px;
+}
+
+@media (max-width: 576px) {
+    .iconic {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+
+
+    }
+
+    .imagess img {
+        width: 100%;
+        max-width: 300px;
+        margin-top: 50px;
+
+    }
+
+    .imagess {
+        order: 1;
+    }
+
+    .structure {
+        order: 2;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .iconic {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+
+
+    }
+
+    .imagess img {
+        width: 100%;
+        max-width: 400px;
+        margin-top: 80px;
+
+    }
+
+    .imagess {
+        order: 1;
+    }
+
+    .structure {
+        order: 2;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .imagess img {
+        width: 400px;
+        margin-top: 100px;
+    }
+
+    .first {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .text h3 {
+        font-size: 18px;
+    }
+
+}
+
+@media (min-width: 993px) and (max-width: 1199px) {
+    .imagess img {
+        width: 450px;
+        margin-top: 120px;
+    }
+
+    .first {
+        margin: 25px;
+        padding: 25px;
+    }
+
+    .text h3 {
+        font-size: 19px;
+    }
+
+}
+
+/* .email{
+    text-align: center;
+    padding: 40px 0;
+    background-color: white;
+    margin: 50px 100px;
+
+}
+.email h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #363958;
+}
+
+.email input[type="email"]{
+    padding: 10px;
+    width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.email input{
+    position: relative;
+}
+.email button{
+    background-color: #4267cc;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    position: absolute;
+   right: 0;
+   top: 0;
+} */
+
+.email {
+    text-align: center;
+    padding: 40px 0;
+    background-color: white;
+    margin: 50px 100px;
+    border-radius: 12px;
+}
+
+/* wrapper ko relative karo */
+.email-box {
+    position: relative;
+    width: 80%;
+    margin: auto;
+
+}
+
+.email h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #363958;
+    text-transform: uppercase;
+}
+
+.email input[type="email"] {
+    padding: 10px 20px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* button input ke right side par */
+.email button {
+    background-color: #4267cc;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@media (max-width: 576px) {
+    .email {
+        margin: 30px 20px;
+        padding: 40px;
+    }
+
+    .email-box {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .email button {
+        position: static;
+        transform: none;
+        margin-top: 10px;
+        width: 100%;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .email {
+        margin: 40px 40px;
+        padding: 40px;
+    }
+
+    .email-box {
+        width: 100%;
+        padding: 30px;
+    }
+
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .email {
+        margin: 50px 60px;
+        padding: 40px;
+    }
+
+    .email-box {
+        width: 100%;
+        padding: 40px;
+    }
+
+}
+
+@media (min-width: 993px) and (max-width: 1199px) {
+    .email {
+        margin: 50px 80px;
+        padding: 40px;
+    }
+
+    .email-box {
+        width: 100%;
+        padding: 50px;
+    }
+
+
+
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 80px;
+    background: #f7f7f7;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    width: 200px;
+    margin-bottom: 30px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #363958;
+}
+
+.footer-column p {
+    color: #555;
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+.footer-column p:hover {
+    color: black;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px 0;
+    background: #f7f7f7;
+    font-size: 14px;
+    color: #302c2c;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .footer-column {
+        width: 100%;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .footer-column {
+        width: 100%;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .footer-column {
+        width: 45%;
+    }
+}
+
+@media (min-width: 993px) and (max-width: 1199px) {
+    .footer {
+        justify-content: space-between;
+    }
+
+    .footer-column {
+        width: 22%;
+    }
+}
